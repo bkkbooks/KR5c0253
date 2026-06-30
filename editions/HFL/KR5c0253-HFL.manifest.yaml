@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0253/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0253/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三皇內文遺祕
+  date: '2015-08-29 00:55:03.686960'
+  source:
+    repository: kanripo
+    path: KR5c0253
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0253_000-HFL.yaml, hash: 'sha256:d74b7aa62b52004db58842ff9b91459d24100ed8bf910981213d685dc7e2bdbb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0253_000-HFL.markers.yaml, hash: 'sha256:6eb10e7c20f24cf9dc35f02314eff9d99d0bdeb72e51210d85aafead940442c0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0253_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2931
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:df371fdcb349fea12bc8ecd9c3d1994eb5e4c10d74a5cc02c922db83049125e9
